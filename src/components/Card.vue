@@ -4,7 +4,7 @@
     <div class="flex max-md:justify-center gap-[62px] flex-wrap">
       <div class="flex gap-[15px]">
         <div>
-          <div class="w-[265px] h-[314px] relative">
+          <div class="max-w-[265px] h-[314px] relative">
             <img class="mb-[10px]" src="../assets/first-img.png" alt="first-img">
             <img class="absolute right-[1px] bottom-[1px] hover:cursor-pointer" src="../assets/favorites.svg" alt="favorite-icon">
           </div>
@@ -37,7 +37,7 @@
 
       <div class="flex gap-[15px]">
         <div>
-          <div class="w-[265px] h-[314px] relative">
+          <div class="max-w-[265px] h-[314px] relative">
             <img class="mb-[10px]" src="../assets/second-img.png" alt="second-img">
             <img class="absolute right-[1px] bottom-[1px] hover:cursor-pointer" src="../assets/favorites.svg" alt="favorite-icon">
           </div>
