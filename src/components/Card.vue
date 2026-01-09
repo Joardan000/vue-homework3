@@ -1,7 +1,7 @@
 <template>
   <div>
     <div class="max-w-[712px] w-full h-[1px] rounded-[1px] bg-[#C9C9C9] mb-[17px]"></div>
-    <div class="flex max-md:justify-center gap-[62px] flex-wrap">
+    <div class="flex max-lg:justify-center max-lg:mx-auto gap-[62px] flex-wrap">
       <div class="flex gap-[15px]">
         <div>
           <div class="max-w-[265px] h-[314px] relative">

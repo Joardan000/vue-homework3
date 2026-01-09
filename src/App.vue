@@ -8,7 +8,7 @@
     </section>
     <section>
       <div class="container">
-        <div class="flex items-start justify-between flex-wrap">
+        <div class="flex items-start max-lg:justify-center justify-between flex-wrap">
           <Card @update:total="allSummary = $event" category="Cotton T Shirt" name1="Full Sleeve Zipper"
                 name2="Basic Slim Fit T-Shirt" :first="number1" :second="number2"/>
           <Order :allPrice="allSummary"/>

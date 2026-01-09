@@ -1,6 +1,6 @@
 <template>
   <div
-      class="p-[52px_0_37px_0] flex justify-center  items-center max-w-[306px] w-full border border-[#D9D9D9] mt-[30px] mb-[39px]">
+      class="p-[52px_0_37px_0] flex justify-center max-lg:mx-auto items-center max-w-[306px] w-full border border-[#D9D9D9] mt-[30px] mb-[39px]">
     <div>
       <p class="font-[500] text-[14px] tracking-[1px] mb-[22px]">ORDER SUMMARY</p>
       <div class="flex items-center justify-between mb-[5px]">
